@@ -1,0 +1,13 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /private/
+
+User-Agent: Googlebot
+Allow: /
+
+User-Agent: Bingbot
+Allow: /
+
+Host: https://youtubethumbnaildownloader.com
+Sitemap: https://youtubethumbnaildownloader.com/sitemap.xml

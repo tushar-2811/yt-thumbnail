@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/tusharrawat/Desktop/tus/app/layout.tsx"],"sourcesContent":["// This root layout is required for the app directory\n// but we'll redirect to locale-specific layouts\nexport default function RootLayout({\n  children,\n}: {\n  children: React.ReactNode;\n}) {\n  return children;\n}\n\n"],"names":[],"mappings":"AAAA,qDAAqD;AACrD,gDAAgD;;;;;AACjC,SAAS,WAAW,EACjC,QAAQ,EAGT;IACC,OAAO;AACT"}}]
+}

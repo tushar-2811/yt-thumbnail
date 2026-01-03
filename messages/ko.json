@@ -1,0 +1,188 @@
+{
+  "metadata": {
+    "title": "YouTube 썸네일 다운로더 - HD, 4K 썸네일 무료 다운로드 | 2026",
+    "description": "무료 YouTube 썸네일 다운로더 2026. 4K, Full HD 1080p, 720p 품질로 YouTube 동영상 썸네일을 다운로드하세요. YouTube, Shorts 및 Vimeo에서 썸네일을 즉시 추출하세요. 가입이 필요 없습니다.",
+    "keywords": "youtube thumbnail downloader, download youtube thumbnail, youtube thumbnail grabber, youtube thumbnail saver, youtube video thumbnail download, 유튜브 썸네일 다운로드",
+    "ogTitle": "YouTube 썸네일 다운로더 - HD 및 4K 썸네일 무료 다운로드",
+    "ogDescription": "4K, Full HD 및 SD 품질의 YouTube 썸네일을 무료로 다운로드하세요.",
+    "ogImageAlt": "YouTube 썸네일 다운로더 미리보기",
+    "twitterTitle": "YouTube 썸네일 다운로더 - HD 및 4K 썸네일 무료 다운로드",
+    "twitterDescription": "4K, Full HD 및 SD 품질의 YouTube 썸네일을 무료로 다운로드하세요."
+  },
+  "navbar": {
+    "title": "YouTube 썸네일",
+    "shortTitle": "YT Thumb",
+    "downloader": "다운로더"
+  },
+  "home": {
+    "badges": {
+      "instantDownload": "즉시 다운로드",
+      "freeSecure": "100% 무료 및 보안",
+      "rating": "4.9/5 평점"
+    },
+    "hero": {
+      "title": "YouTube 썸네일 다운로더",
+      "subtitle": "무료 HD 및 4K 다운로드 도구",
+      "description": "4K Ultra HD, Full HD 1080p 및 표준 품질로 YouTube 썸네일을 무료로 다운로드하세요. 온라인에서 가장 빠르고 쉬운 YouTube 썸네일 그래버.",
+      "subDescription": "YouTube, YouTube Shorts 및 Vimeo 동영상에서 고품질 썸네일을 즉시 추출하세요. 가입이 필요 없습니다. 모든 기기에서 작동합니다."
+    },
+    "features": {
+      "quality": "4K 및 HD 품질",
+      "instant": "즉시 다운로드",
+      "noSignup": "가입 필요 없음",
+      "free": "100% 무료"
+    },
+    "platforms": {
+      "label": "지원",
+      "youtube": "YouTube 동영상",
+      "shorts": "YouTube Shorts",
+      "live": "라이브 스트림",
+      "vimeo": "Vimeo",
+      "more": "및 기타"
+    },
+    "cta": {
+      "tryNow": "지금 사용해 보세요 - 위에 YouTube URL을 붙여넣으세요"
+    }
+  },
+  "tool": {
+    "placeholder": "여기에 YouTube 동영상 URL 붙여넣기...",
+    "button": "썸네일 가져오기",
+    "processing": "처리 중...",
+    "error": "유효하지 않은 YouTube URL입니다. 링크를 확인하고 다시 시도해 주세요.",
+    "availableSizes": "사용 가능한 썸네일 크기",
+    "maxHd": "최대 HD (4K)",
+    "highDef": "고화질 (HD)",
+    "standard": "표준",
+    "medium": "중간",
+    "preview": "HD 미리보기",
+    "download": "다운로드",
+    "notAvailable": "사용 불가"
+  },
+  "seo": {
+    "howTo": {
+      "title": "3단계로 YouTube 썸네일을 다운로드하는 방법",
+      "description": "저희 무료 YouTube 썸네일 다운로더를 사용하면 고품질 동영상 썸네일을 매우 쉽게 추출하고 저장할 수 있습니다.",
+      "step1Title": "1단계: YouTube URL 복사",
+      "step1Desc": "브라우저나 앱에서 YouTube를 엽니다. 썸네일을 다운로드하려는 동영상을 찾습니다. 주소 표시줄에서 동영상 URL을 복사합니다.",
+      "step2Title": "2단계: 링크 붙여넣기",
+      "step2Desc": "YouTube 썸네일 다운로더 도구로 돌아옵니다. 복사한 URL을 위의 입력 상자에 붙여넣습니다.",
+      "step3Title": "3단계: 썸네일 다운로드",
+      "step3Desc": "원하는 해상도를 선택하고 다운로드를 클릭하여 썸네일을 기기에 저장합니다."
+    },
+    "features": {
+      "title": "왜 우리의 YouTube 썸네일 그래버를 사용해야 하나요?",
+      "description": "매력적인 썸네일은 YouTube에서 높은 클릭률(CTR)을 달성하는 데 가장 중요한 요소입니다.",
+      "fastTitle": "번개처럼 빠름",
+      "fastDesc": "몇 초 만에 YouTube 썸네일을 다운로드하세요. 대기 시간이나 처리 지연이 없습니다.",
+      "secureTitle": "100% 안전 및 보안",
+      "secureDesc": "서버에 데이터가 저장되지 않습니다. 귀하의 개인 정보 보호 및 보안이 최우선입니다.",
+      "worldwideTitle": "전 세계에서 작동",
+      "worldwideDesc": "어느 국가에서나 접속 가능합니다. 지리적 제한이나 VPN이 필요하지 않습니다.",
+      "mobileTitle": "모바일 친화적",
+      "mobileDesc": "iPhone, Android, iPad 및 모든 모바일 기기에서 완벽하게 작동합니다.",
+      "browsersTitle": "모든 브라우저",
+      "browsersDesc": "Chrome, Safari, Firefox, Edge 및 모든 최신 브라우저와 호환됩니다.",
+      "resolutionsTitle": "다양한 해상도",
+      "resolutionsDesc": "4K, Full HD 1080p, HD 720p 및 SD 품질의 썸네일을 다운로드하세요.",
+      "keyFeaturesTitle": "YouTube 썸네일 다운로드 도구의 주요 기능",
+      "f1": "4K Ultra HD 해상도 썸네일 지원",
+      "f2": "Full HD, HD 720p 및 SD 품질 이미지 다운로드",
+      "f3": "YouTube Shorts, 일반 동영상 및 라이브 스트림과 작동",
+      "f4": "Vimeo 동영상 썸네일 추출 지원",
+      "f5": "완전 무료 사용 - 숨겨진 비용 없음",
+      "f6": "가입이나 계정 등록 필요 없음",
+      "f7": "무제한 다운로드 - 일일 또는 월간 제한 없음",
+      "f8": "모든 기기에서 작동: iPhone, Android, Mac, Windows PC",
+      "f9": "안전한 추출 - 서버에 데이터 저장 안 함",
+      "f10": "즉시 다운로드를 위한 빠른 CDN 전송",
+      "f11": "소프트웨어 설치 필요 없음 - 100% 웹 기반",
+      "f12": "비공개 및 익명 - 다운로드를 추적하지 않음"
+    },
+    "resolutions": {
+      "title": "YouTube 썸네일 크기 및 해상도 설명",
+      "description": "YouTube 썸네일 크기를 이해하는 것은 콘텐츠 제작자에게 중요합니다.",
+      "quality": "품질",
+      "resolution": "해상도",
+      "bestFor": "용도",
+      "maxHdQuality": "최대 HD (4K)",
+      "maxHdRes": "1920 × 1080 픽셀",
+      "maxHdBest": "전문가용, 고품질 인쇄, 대형 디스플레이",
+      "hdQuality": "고화질 (HD)",
+      "hdRes": "640 × 480 픽셀",
+      "hdBest": "웹사이트, 블로그, 소셜 미디어 게시물",
+      "standardQuality": "표준 품질",
+      "standardRes": "480 × 360 픽셀",
+      "standardBest": "미리보기, 썸네일, 이메일 뉴스레터",
+      "mediumQuality": "중간 품질",
+      "mediumRes": "320 × 180 픽셀",
+      "mediumBest": "작은 미리보기, 모바일 앱, 자리 표시자"
+    },
+    "useCases": {
+      "title": "누가 YouTube 썸네일 다운로더를 사용하나요?",
+      "description": "저희 무료 YouTube 썸네일 그래버는 전 세계 수백만 명의 사람들이 사용합니다:",
+      "creatorsTitle": "콘텐츠 제작자 및 유튜버",
+      "creatorsDesc": "자신의 동영상 썸네일을 보관하고 틈새 시장에서 성공적인 디자인을 연구하세요.",
+      "marketersTitle": "디지털 마케터 및 대행사",
+      "marketersDesc": "경쟁사의 썸네일 전략을 분석하고 트렌디한 시각적 스타일을 조사하세요.",
+      "designersTitle": "그래픽 디자이너",
+      "designersDesc": "상위 채널에서 사용하는 썸네일 디자인 기술과 타이포그래피 선택을 연구하세요.",
+      "educatorsTitle": "교육자 및 학생",
+      "educatorsDesc": "연구 및 학술 프로젝트를 위해 교육용 동영상 썸네일을 저장하세요.",
+      "bloggersTitle": "블로거 및 웹사이트 소유자",
+      "bloggersDesc": "YouTube 콘텐츠가 포함된 동영상 모음 게시물 및 참고 자료를 만드세요.",
+      "socialTitle": "소셜 미디어 관리자",
+      "socialDesc": "소셜 미디어 게시물을 위한 콘텐츠를 큐레이팅하고 멀티 플랫폼 동영상 홍보를 관리하세요."
+    },
+    "faq": {
+      "title": "자주 묻는 질문 (FAQ)",
+      "q1": "YouTube 썸네일을 다운로드하는 것은 합법인가요?",
+      "a1": "네, 개인적인 용도, 영감 또는 교육 목적으로 YouTube 썸네일을 다운로드하는 것은 일반적으로 공정 사용에 따라 합법으로 간주됩니다.",
+      "q2": "YouTube Shorts에서 썸네일을 다운로드할 수 있나요?",
+      "a2": "물론입니다! 저희 도구는 YouTube Shorts, 일반 동영상, 라이브 스트림 및 일부 공개 동영상을 완벽하게 지원합니다.",
+      "q3": "왜 4K 썸네일 옵션을 사용할 수 없는 경우가 있나요?",
+      "a3": "모든 YouTube 동영상에 4K 해상도 썸네일이 있는 것은 아닙니다. 최대 해상도는 원본 동영상 품질에 따라 다릅니다.",
+      "q4": "iPhone과 Android에서 작동하나요?",
+      "a4": "네! 저희 도구는 iPhone, iPad, Android 폰, Mac 및 Windows PC를 포함한 모든 기기에서 완벽하게 작동합니다.",
+      "q5": "이 도구는 완전히 무료인가요?",
+      "a5": "네, 저희 YouTube 썸네일 다운로더는 숨겨진 비용 없이 100% 무료이며 다운로드 제한이 없습니다.",
+      "q6": "가장 좋은 YouTube 썸네일 크기는 무엇인가요?",
+      "a6": "권장 크기는 16:9 비율의 1280 × 720 픽셀이며 파일 크기는 2MB 미만입니다.",
+      "q7": "YouTube 동영상 URL은 어떻게 얻나요?",
+      "a7": "브라우저의 주소 표시줄에서 URL을 복사하거나 동영상 아래의 공유 버튼을 클릭하세요.",
+      "q8": "Vimeo 썸네일도 다운로드할 수 있나요?",
+      "a8": "네! 저희 도구는 YouTube와 Vimeo 동영상 플랫폼을 모두 지원합니다.",
+      "q9": "내 다운로드나 URL을 저장하나요?",
+      "a9": "아니요, 저희는 썸네일, URL 또는 개인 데이터를 서버에 저장하지 않습니다.",
+      "q10": "스크린샷 대신 이것을 사용하는 이유는 무엇인가요?",
+      "a10": "저희 도구는 압축된 스크린샷과 달리 종종 4K 해상도의 최고 품질 원본 이미지를 제공합니다."
+    },
+    "guide": {
+      "title": "YouTube 썸네일 완벽 가이드",
+      "p1": "YouTube 썸네일은 동영상 콘텐츠로 가는 시각적 관문입니다. 연구에 따르면 맞춤 썸네일은 클릭률을 최대 154%까지 높일 수 있습니다.",
+      "p2": "저희 도구는 콘텐츠 제작자와 마케터가 분석 및 영감을 위해 고품질 동영상 썸네일에 액세스할 수 있도록 돕습니다.",
+      "p3": "추출기는 표준 동영상, Shorts 및 라이브 스트림을 포함한 모든 주요 동영상 형식을 지원합니다.",
+      "p4": "다른 도구와 달리 저희 다운로더는 소프트웨어 설치 없이 브라우저에서 완전히 작동합니다."
+    },
+    "stats": {
+      "monthlyUsers": "월간 사용자",
+      "thumbnailsDownloaded": "다운로드된 썸네일",
+      "userRating": "사용자 평점",
+      "securePrivate": "보안 및 비공개"
+    }
+  },
+  "footer": {
+    "brandName": "YouTube 썸네일 다운로더",
+    "description": "가장 신뢰할 수 있는 무료 YouTube 썸네일 다운로더 도구. 4K, Full HD 1080p, 720p 및 SD 품질의 고품질 썸네일을 다운로드하세요.",
+    "free": "✓ 100% 무료",
+    "noRegistration": "✓ 가입 필요 없음",
+    "instant": "✓ 즉시 다운로드",
+    "legal": "법적 고지",
+    "privacyPolicy": "개인정보 처리방침",
+    "termsOfService": "서비스 약관",
+    "disclaimer": "면책 조항",
+    "popularSearches": "인기 검색어:",
+    "searchKeywords": "YouTube thumbnail downloader, download YouTube thumbnail, YouTube thumbnail grabber, thumbnail download HD, 4K thumbnail download",
+    "copyright": "YouTube 썸네일 다운로더. All rights reserved.",
+    "affiliateDisclaimer": "이 웹사이트는 YouTube, Google 또는 Alphabet Inc.와 제휴하지 않았습니다. YouTube™는 Google LLC의 상표입니다."
+  }
+}

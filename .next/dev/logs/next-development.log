@@ -1,0 +1,31 @@
+[00:00:02.978] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:03.056] Server  LOG      ✓ Ready in 2.8s
+[00:05:49.404] Browser ERROR   ./app/[locale]/layout.tsx:11:1
+Parsing ecmascript source code failed
+   9 | import Goog
+  10 |
+> 11 | const SITE_URL = getSiteUrl();
+     | ^^^^^
+  12 | const SITE_NAME = "YouTube Thumbnail Downloader";
+  13 |
+  14 | export const viewport: Viewport = {
+
+Expected ',', got 'const'
+[00:05:50.627] Server  LOG      ✓ Compiled in 83ms
+[00:12:48.943] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:51.859] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:53.681] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:58.544] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:01.966] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:21.894] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[04:13:14.232] Server  LOG        Reload env: .env.local
+[04:13:14.546] Server  ERROR    ⨯ TypeError: Invalid URL
+[04:13:14.546] Server  LOG      ✓ Compiled in 159ms
+[04:13:14.680] Server  ERROR    ⨯ TypeError: Invalid URL
+[04:13:14.737] Server  ERROR    ⨯ TypeError: Invalid URL
+[04:13:14.983] Browser ERROR   uncaughtError: TypeError: Invalid URL
+[04:13:15.982] Server  LOG        Reload env: .env.local
+[04:13:20.557] Server  LOG        Reload env: .env.local
+[04:15:45.129] Server  LOG        Reload env: .env.local
+[04:15:51.787] Server  LOG        Reload env: .env.local
+[04:15:54.013] Server  LOG        Reload env: .env.local
